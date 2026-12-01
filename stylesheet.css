@@ -135,6 +135,18 @@ span.highlight {
   background-color: #ffffd0;
 }
 
+/* Sub-heading inside a section (e.g. domestic papers under Publications) */
+.subhead {
+  margin: 14px 0 6px;
+  font-weight: 700;
+}
+
+/* Small footnote next to links, e.g. "* Equal contribution" */
+.note {
+  font-size: 13px;
+  color: #666;
+}
+
 /* Stack the bio text and profile photo on narrow screens */
 @media (max-width: 600px) {
   .profile-row,
@@ -191,6 +203,10 @@ span.highlight {
 
   span.highlight {
     background-color: #4a4a28;
+  }
+
+  .note {
+    color: #aaa;
   }
 
   h2 {
