@@ -104,24 +104,24 @@
           with $\mu = -0.8$ and $\sigma = 0.8$ on ImageNet. This shifts most training points toward moderately noisy states where $1-t$ is not tiny. We reuse the same $(\mu,\sigma)$ for motion, so between clipping and this time schedule the JiT loss stays numerically well-behaved without further modifications.
         </p>
         <h2>Results: clipping at sampling hurts motion quality</h2>
-        <figure style="margin:20px auto;width:100%;max-width:800px;">
-          <img src="files/blog/Table1.png" alt="Table 1: Effect of prediction / loss parameterization" style="width:100%;height:auto;display:block;">
-          <figcaption style="color:gray;font-size:small;margin-top:8px;text-align:left;">
+        <figure>
+          <img src="files/blog/Table1.png" alt="Table 1: Effect of prediction / loss parameterization" >
+          <figcaption>
             Table 1. Text-conditioned motion generation with ACMDM on HumanML3D under different prediction targets and clipping schemes. Clipping $(1 - t)$ at sampling severely degrades quality, while JiT-style x-prediction with v-loss and clipping only during training slightly improves over the original velocity baseline.
           </figcaption>
         </figure>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px auto 24px;max-width:960px;">
-          <div style="display:flex;flex-direction:column;gap:6px;align-items:center;">
-            <video src="files/blog/walk_ACMDM_velocity_baseline.mp4" controls autoplay loop muted playsinline style="width:100%;height:auto;display:block;"></video>
-            <p style="color:gray;font-size:12px;margin:0;text-align:center;">ACMDM (Baseline)</p>
+        <div class="video-grid">
+          <div class="video-item">
+            <video src="files/blog/walk_ACMDM_velocity_baseline.mp4" controls autoplay loop muted playsinline ></video>
+            <p class="caption">ACMDM (Baseline)</p>
           </div>
-          <div style="display:flex;flex-direction:column;gap:6px;align-items:center;">
-            <video src="files/blog/walk_ACMDM_JiT_clipped.mp4" controls autoplay loop muted playsinline style="width:100%;height:auto;display:block;"></video>
-            <p style="color:gray;font-size:12px;margin:0;text-align:center;">ACMDM-JiT (Clip Train &amp; Sample)</p>
+          <div class="video-item">
+            <video src="files/blog/walk_ACMDM_JiT_clipped.mp4" controls autoplay loop muted playsinline ></video>
+            <p class="caption">ACMDM-JiT (Clip Train &amp; Sample)</p>
           </div>
-          <div style="display:flex;flex-direction:column;gap:6px;align-items:center;">
-            <video src="files/blog/walk_ACMDM_JiT_clip_only_train.mp4" controls autoplay loop muted playsinline style="width:100%;height:auto;display:block;"></video>
-            <p style="color:gray;font-size:12px;margin:0;text-align:center;">ACMDM-JiT (Clip Train Only)</p>
+          <div class="video-item">
+            <video src="files/blog/walk_ACMDM_JiT_clip_only_train.mp4" controls autoplay loop muted playsinline ></video>
+            <p class="caption">ACMDM-JiT (Clip Train Only)</p>
           </div>
         </div>
         <p>

@@ -72,7 +72,7 @@ ol {
 }
 
 .page {
-  max-width: 760px;
+  max-width: 860px;
   margin: 0 auto;
   padding: 72px 24px 56px;
 }
@@ -210,10 +210,6 @@ ol {
 
 /* ---------- Article (blog post) ---------- */
 
-.article {
-  max-width: 720px;
-}
-
 .article .back {
   display: inline-block;
   margin-bottom: 28px;
@@ -252,8 +248,36 @@ ol {
 
 .article img,
 .article video {
-  max-width: 100%;
+  display: block;
+  width: 100%;
+  height: auto;
   border-radius: 6px;
+}
+
+.article figure {
+  margin: 28px 0;
+}
+
+.article figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 28px;
+}
+
+.video-item .caption {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.4;
+  text-align: center;
 }
 
 .article hr {
@@ -307,6 +331,13 @@ ol {
 
   .page > section {
     margin-top: 42px;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .timeline li {
