@@ -8,7 +8,6 @@
   --rule: #e7e7ea;
   --accent: #1a56c4;
   --badge-bg: #f1f3f6;
-  --badge-text: #44474d;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -19,8 +18,7 @@
     --rule: #2b2c30;
     --accent: #8ab4f8;
     --badge-bg: #1f2125;
-    --badge-text: #c3c5cb;
-  }
+    }
 }
 
 *,
@@ -200,11 +198,7 @@ ol {
 }
 
 .venue {
-  padding: 1px 9px;
-  border-radius: 999px;
-  background: var(--badge-bg);
-  color: var(--badge-text);
-  font-size: 0.8rem;
+  color: var(--text);
   font-weight: 600;
   white-space: nowrap;
 }
