@@ -114,6 +114,13 @@ ol {
   font-weight: 500;
 }
 
+.icon {
+  width: 1em;
+  height: 1em;
+  margin-right: 0.36em;
+  vertical-align: -0.14em;
+}
+
 /* ---------- Sections ---------- */
 
 .page > section {
