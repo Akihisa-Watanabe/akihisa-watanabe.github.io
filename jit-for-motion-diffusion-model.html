@@ -165,6 +165,19 @@
           <a href="https://github.com/Akihisa-Watanabe/ACMDM-JiT">code on GitHub</a>!
           Feel free to reach out via <a href="mailto:akihisa@ruri.waseda.jp">email</a>, <a href="https://twitter.com/Akihisa_Wat">Twitter</a>, or <a href="https://github.com/Akihisa-Watanabe">GitHub</a> if you have any questions, comments, or feedback.
         </p>
+        <h2>Citation</h2>
+        <p>If you find this post useful, please cite it as:</p>
+        <div class="bibtex">
+          <button type="button" class="copy" data-copy="bibtex">Copy</button>
+<pre id="bibtex"><code>@misc{watanabe2025jit,
+  author       = {Watanabe, Akihisa},
+  title        = {{JiT} for Motion Diffusion Models},
+  year         = {2025},
+  month        = dec,
+  howpublished = {\url{https://akihisa-watanabe.github.io/jit-for-motion-diffusion-model.html}},
+  note         = {Blog post}
+}</code></pre>
+        </div>
         <hr>
         <h2>References</h2>
           <ol>
@@ -204,5 +217,16 @@
         <a href="index.html">&larr; Back to home</a>
       </footer>
     </main>
+    <script>
+      document.querySelectorAll('button.copy').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var text = document.getElementById(btn.dataset.copy).textContent;
+          navigator.clipboard.writeText(text).then(function () {
+            btn.textContent = 'Copied';
+            setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+          });
+        });
+      });
+    </script>
   </body>
 </html>

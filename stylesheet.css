@@ -280,6 +280,41 @@ ol {
   text-align: center;
 }
 
+.bibtex {
+  position: relative;
+  margin: 16px 0 8px;
+}
+
+.bibtex pre {
+  margin: 0;
+  padding: 16px 18px;
+  overflow-x: auto;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--badge-bg);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.bibtex .copy {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 3px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.bibtex .copy:hover {
+  color: var(--text);
+}
+
 .article hr {
   margin: 40px 0 20px;
   border: 0;
